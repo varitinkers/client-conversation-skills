@@ -9,14 +9,14 @@ It's for anyone who sells a service or has hard conversations with clients, part
 In Claude Code, add this repo as a marketplace and install it:
 
 ```
-/plugin marketplace add VTIE/client-conversation-skills
+/plugin marketplace add varissaratiya/client-conversation-skills
 /plugin install client-conversation-skills@client-conversation-skills
 ```
 
 Or copy the skills by hand:
 
 ```bash
-git clone https://github.com/VTIE/client-conversation-skills.git
+git clone https://github.com/varissaratiya/client-conversation-skills.git
 cp -R client-conversation-skills/skills/* ~/.claude/skills/
 ```
 
@@ -168,7 +168,7 @@ MIT, see [LICENSE](LICENSE).
 
 Found a wrong or weak line in a skill? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Want the research-backed version, where every tip is cited and rated for strength? See the sibling repo [evidence-skills](https://github.com/VTIE/evidence-skills).
+Want the research-backed version, where every tip is cited and rated for strength? See the sibling repo [evidence-skills](https://github.com/varissaratiya/evidence-skills).
 
 ## All 44 skills
 
